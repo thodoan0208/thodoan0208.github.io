@@ -1,16 +1,50 @@
-# Doan Ngoc Anh Tho | Data Science & Analytics Portfolio
+# Tracy Doan | Data Scientist · Analytics Engineer
+Portfolio V3 — 16/12/2026
 
-A static portfolio website. Open index.html locally or deploy on GitHub Pages.
+Thiết kế riêng Dark Navy & Emerald, sidebar hồ sơ, nội dung EN/VI, dark/light, tìm kiếm, project filter, case-study detail, CV PDF, blog và lộ trình 2026–2030. Website tĩnh: không cần npm, framework, server, database hoặc API key.
 
-## Publish / Xuất bản miễn phí
-1. Create a **public** repository named exactly `thodoan0208.github.io` (if it already exists, inspect it before changing it).
-2. Extract the ZIP and upload the contents of the extracted folder to the repository root: index.html, style.css, app.js, assets/, README.md and .nojekyll. Do not upload only the ZIP or an enclosing folder.
-3. Commit to main. Open Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
-4. Wait for a successful deployment and visit https://thodoan0208.github.io/.
-5. If publishing to a different domain or project path, update og:url and og:image in index.html to match the actual public URL.
-6. Update LinkedIn Featured with the new URL. The cover image is assets/portfolio-cover.png; the metadata supports link previews, but LinkedIn may cache old previews.
+## 1. Xem thử
+1. Giải nén ZIP, mở index.html bằng Chrome/Edge.
+2. Mặc định EN và Dark. Nhấn VI để chuyển sang tiếng Việt, nút mặt trời để bật Light Mode. Trình duyệt lưu lựa chọn.
+3. Kiểm tra menu, xem Project, chọn bộ lọc, đọc case study, nút tìm kiếm, tải CV và in CV.
+4. Kiểm tra nội dung CV, tên trường, mốc năm làm việc và link LinkedIn trước khi đăng. CV tải xuống là bản công khai tiếng Anh; Print Resume hiển thị nội dung theo ngôn ngữ đang chọn.
+5. Avatar TD được dùng vì chưa nhận ảnh chân dung của bạn.
 
-Docs: https://docs.github.com/en/pages/quickstart
+## 2. Cập nhật repository đã có
+Không cần tạo repository mới. Repository hiện tại: https://github.com/thodoan0208/thodoan0208.github.io
+Đã xác nhận trước đó repository public có index.html và README.md, nhánh main. Chưa xác nhận Pages đang hoạt động.
 
-## Scope
-This portable export contains eight case studies and three repository collections. It uses HTML, CSS, JavaScript and locally stored images; no backend or ChatGPT hosting is required. Case studies using synthetic data are not verified real-world commercial results. Academic dissertation work is labeled separately.
+### Cách an toàn: tạo nhánh backup
+1. Mở repository > Code. Chọn nút nhánh main, nhập backup-before-v3 > Create branch từ main.
+2. Chọn lại main. Nếu muốn thử trước khi public, tạo nhánh portfolio-v3 từ main và chỉ merge sau khi review.
+3. Chọn Add file > Upload files, kéo các file giải nén vào thư mục gốc:
+   - index.html
+   - Tracy_Doan_Resume.pdf
+   - README.md
+   - .nojekyll
+   Không upload nguyên ZIP, không tạo thư mục lồng portfolio_v3.
+4. Nếu không thấy .nojekyll: GitHub Add file > Create new file, đặt tên .nojekyll, để trống hoặc thêm một dòng, rồi commit.
+5. Commit message: "Update portfolio to V3 — bilingual resume and projects".
+6. Nếu làm trên nhánh portfolio-v3, mở pull request vào main, review thay đổi và merge khi sẵn sàng. Nếu cần quay lại, dùng lịch sử commit hoặc nhánh backup. Không xóa các file cũ không liên quan.
+
+## 3. Bật hoặc kiểm tra GitHub Pages
+1. Vào Settings > Pages.
+2. Build and deployment > Source: Deploy from a branch > main > /(root) > Save.
+3. Nếu Pages đã dùng main/root, không cần chỉnh lại.
+4. Tab Actions: kiểm tra workflow triển khai kết thúc thành công.
+5. Settings > Pages > Visit site. URL dự kiến: https://thodoan0208.github.io/
+6. Mở trình duyệt ẩn danh và điện thoại, kiểm tra EN/VI, tải CV, GitHub/LinkedIn, giao diện. Nếu 404: kiểm tra nhánh main, index.html ở root, Pages source và Actions.
+
+## 4. Gắn website với LinkedIn và CV
+Chỉ sau khi site hoạt động: LinkedIn Profile > Add profile section > Featured > Add a link. Title: Tracy Doan | Data Scientist & Analytics Engineer. Dán URL website. Có thể thêm vào Contact info và CV.
+
+## 5. Cách bảo trì
+- index.html chứa CSS, JS và dữ liệu dự án. DATA = nội dung EN; projectsVI, casesVI, notesVI = bản dịch VI tương ứng theo thứ tự. JOBS, ROAD và en/vi dictionaries là kinh nghiệm, roadmap và nhãn.
+- Khi sửa một dự án, sửa cả EN/VI cùng thứ tự. Chỉ ghi "Completed" hoặc số liệu khi có bằng chứng; dùng trạng thái "In progress" nếu chưa xong.
+- Thêm ảnh thật: upload portrait.jpg mà bạn có quyền sử dụng vào root. Trong index.html, thay <div class="avatar" id="avatar">TD</div> bằng <img class="avatar" id="avatar" src="portrait.jpg" alt="Tracy Doan">. Giữ ảnh dưới 1 MB nếu có thể.
+- Link LinkedIn lấy từ hồ sơ trước đó, cần xác minh. Cập nhật ở hero, contact và print resume nếu sai.
+- CV PDF tiếng Anh đang nhúng sẵn trong HTML (để mở file độc lập). Để cập nhật đơn giản, upload PDF mới cùng tên và đổi const PDF="data:..." thành const PDF="Tracy_Doan_Resume.pdf"; khi mở HTML local phải giữ PDF cùng thư mục. Cập nhật JOBS/summary đồng thời.
+- Không đăng dữ liệu, dashboard, mã nguồn nội bộ, thông tin khách hàng, payslip hay thông tin cá nhân không muốn công khai.
+
+## Evidence & limitations
+Seven repository metadata and READMEs were checked on 16 Dec 2026; all describe synthetic data. The current M5-named repository describes a synthetic retail forecasting case. An older academic chatbot dissertation is presented as academic research without an inaccessible repository link. Reported tests and model outcomes have not been independently rerun. Work experience is based on the supplied profile/CV, not independently employer-verified. Role labels in the headline are positioning, not a claim of having held a Data Scientist title. The roadmap is aspirational. The website uses an initials avatar and conceptual project graphics, not photos or actual business charts. Code/logic tests passed; full visual browser testing is unavailable in this execution environment. No repository write or publication was performed.
