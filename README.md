@@ -1,5 +1,9 @@
 # Tracy Doan | Data Scientist · Analytics Engineer
-Portfolio V3 — 16/12/2026
+Portfolio V3 — updated 21/12/2026
+
+[Download Data Scientist CV (PDF)](Tracy_Doan_Resume.pdf) · [Live portfolio](https://thodoan0208.github.io/) · [CareAssist AI V1.5](https://github.com/thodoan0208/healthcare-nlp-ml-research)
+
+CareAssist AI V1.5 is featured first: 96.15% classification accuracy and 95.77% macro F1 on 26 synthetic cases; Recall@3 100% on 16 administrative queries. These are synthetic research results, not clinical validation. The public CV omits the personal telephone number.
 
 Thiết kế riêng Dark Navy & Emerald, sidebar hồ sơ, nội dung EN/VI, dark/light, tìm kiếm, project filter, case-study detail, CV PDF, blog và lộ trình 2026–2030. Website tĩnh: không cần npm, framework, server, database hoặc API key.
 
@@ -43,8 +47,8 @@ Chỉ sau khi site hoạt động: LinkedIn Profile > Add profile section > Feat
 - Khi sửa một dự án, sửa cả EN/VI cùng thứ tự. Chỉ ghi "Completed" hoặc số liệu khi có bằng chứng; dùng trạng thái "In progress" nếu chưa xong.
 - Thêm ảnh thật: upload portrait.jpg mà bạn có quyền sử dụng vào root. Trong index.html, thay <div class="avatar" id="avatar">TD</div> bằng <img class="avatar" id="avatar" src="portrait.jpg" alt="Tracy Doan">. Giữ ảnh dưới 1 MB nếu có thể.
 - Link LinkedIn lấy từ hồ sơ trước đó, cần xác minh. Cập nhật ở hero, contact và print resume nếu sai.
-- CV PDF tiếng Anh đang nhúng sẵn trong HTML (để mở file độc lập). Để cập nhật đơn giản, upload PDF mới cùng tên và đổi const PDF="data:..." thành const PDF="Tracy_Doan_Resume.pdf"; khi mở HTML local phải giữ PDF cùng thư mục. Cập nhật JOBS/summary đồng thời.
+- CV PDF tiếng Anh được liên kết trực tiếp từ Tracy_Doan_Resume.pdf; khi mở HTML local phải giữ PDF cùng thư mục. Cập nhật JOBS/summary đồng thời.
 - Không đăng dữ liệu, dashboard, mã nguồn nội bộ, thông tin khách hàng, payslip hay thông tin cá nhân không muốn công khai.
 
 ## Evidence & limitations
-Seven repository metadata and READMEs were checked on 16 Dec 2026; all describe synthetic data. The current M5-named repository describes a synthetic retail forecasting case. An older academic chatbot dissertation is presented as academic research without an inaccessible repository link. Reported tests and model outcomes have not been independently rerun. Work experience is based on the supplied profile/CV, not independently employer-verified. Role labels in the headline are positioning, not a claim of having held a Data Scientist title. The roadmap is aspirational. The website uses an initials avatar and conceptual project graphics, not photos or actual business charts. Code/logic tests passed; full visual browser testing is unavailable in this execution environment. No repository write or publication was performed.
+Seven repository metadata and READMEs were checked on 16 Dec 2026; all describe synthetic data. The current M5-named repository describes a synthetic retail forecasting case. An older academic chatbot dissertation is presented as academic research without an inaccessible repository link. Reported tests and model outcomes have not been independently rerun. Work experience is based on the supplied profile/CV, not independently employer-verified. Role labels in the headline are positioning, not a claim of having held a Data Scientist title. The roadmap is aspirational. The website uses an initials avatar and conceptual project graphics, not photos or actual business charts. Code/logic tests passed; full visual browser testing is unavailable in this execution environment. The 21 December update replaces the public CV and refreshes CareAssist V1.5 project details; public Pages deployment should be verified separately.
