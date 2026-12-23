@@ -18,7 +18,7 @@ All portfolio metrics retain their synthetic-data or research-prototype limitati
 
 CareAssist AI V1.5 is featured first: 96.15% classification accuracy and 95.77% macro F1 on 26 synthetic cases; Recall@3 100% on 16 administrative queries. These are synthetic research results, not clinical validation. The public CV omits the personal telephone number.
 
-Thiết kế riêng Dark Navy & Emerald, sidebar hồ sơ, nội dung EN/VI, dark/light, tìm kiếm, project filter, case-study detail, CV PDF, blog và lộ trình 2026–2030. Website tĩnh: không cần npm, framework, server, database hoặc API key.
+Thiết kế riêng Ocean Blue (Deep Navy · Cobalt · Sky Blue), sidebar hồ sơ, nội dung EN/VI, dark/light, tìm kiếm, project filter, case-study detail, CV PDF, blog và lộ trình 2026–2030. Website tĩnh: không cần npm, framework, server, database hoặc API key.
 
 ## 1. Xem thử
 1. Giải nén ZIP, mở index.html bằng Chrome/Edge.
