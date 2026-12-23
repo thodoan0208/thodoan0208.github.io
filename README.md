@@ -1,5 +1,18 @@
 # Tracy Doan | Data Scientist · Analytics Engineer
-Portfolio V3 — updated 21/12/2026
+Portfolio 2027 — updated 23/12/2026
+
+## Portfolio + Technical Blog
+
+- `index.html`: bilingual homepage, evidence-first project showcase, AI Lab, professional profile and CV.
+- `case-study.html?project=<slug>`: shareable case-study pages for all 11 existing projects.
+- `blog.html`: searchable, filterable technical journal, with five bilingual articles. Direct article URLs use `blog.html?article=<slug>`.
+- `portfolio-content.js`: project metadata, existing translations and article content; edit this file to add or revise articles.
+- `editorial.css` and `reader.js`: responsive styling, theme and language switching, project and article reader.
+
+All portfolio metrics retain their synthetic-data or research-prototype limitations. Existing CV, repository links, work history, and image files are retained. No new dependency or server required.
+
+---
+
 
 [Download Data Scientist CV (PDF)](Tracy_Doan_Resume.pdf) · [Live portfolio](https://thodoan0208.github.io/) · [CareAssist AI V1.5](https://github.com/thodoan0208/healthcare-nlp-ml-research)
 
