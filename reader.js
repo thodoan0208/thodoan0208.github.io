@@ -1,6 +1,6 @@
 (()=>{"use strict";
-let lang="en",theme="dark",topic="all",query="";
-try{lang=localStorage.getItem("td-v3-lang")==="vi"?"vi":"en";theme=localStorage.getItem("td-v3-theme")==="light"?"light":"dark"}catch{}
+let lang="en",theme="light",topic="all",query="";
+try{lang=localStorage.getItem("td-v3-lang")==="vi"?"vi":"en";theme=localStorage.getItem("td-v3-theme")==="dark"?"dark":"light"}catch{}
 const $=s=>document.getElementById(s), main=$("readerMain"), type=document.body.dataset.page, params=new URLSearchParams(location.search);
 const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const bi=(en,vi)=>lang==="vi"?vi:en, n=()=>lang==="vi"?1:0, item=p=>lang==="vi"?{...p,title:p.vi[0],desc:p.vi[1],scope:p.vi[2],method:p.vi[3],limits:p.vi[4]}:p;

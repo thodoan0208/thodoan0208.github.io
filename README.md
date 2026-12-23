@@ -3,7 +3,7 @@ Portfolio 2027 — updated 23/12/2026
 
 ## Portfolio + Technical Blog
 
-- `index.html`: bilingual homepage, evidence-first project showcase, AI Lab, professional profile and CV.
+- `index.html`: bilingual homepage with horizontal navigation, self-introduction, About Me, evidence-first case studies, AI Lab, profile and CV.
 - `case-study.html?project=<slug>`: shareable case-study pages for all 11 existing projects.
 - `blog.html`: searchable, filterable technical journal, with five bilingual articles. Direct article URLs use `blog.html?article=<slug>`.
 - `portfolio-content.js`: project metadata, existing translations and article content; edit this file to add or revise articles.
@@ -18,11 +18,11 @@ All portfolio metrics retain their synthetic-data or research-prototype limitati
 
 CareAssist AI V1.5 is featured first: 96.15% classification accuracy and 95.77% macro F1 on 26 synthetic cases; Recall@3 100% on 16 administrative queries. These are synthetic research results, not clinical validation. The public CV omits the personal telephone number.
 
-Thiết kế riêng Ocean Blue (Deep Navy · Cobalt · Sky Blue), sidebar hồ sơ, nội dung EN/VI, dark/light, tìm kiếm, project filter, case-study detail, CV PDF, blog và lộ trình 2026–2030. Website tĩnh: không cần npm, framework, server, database hoặc API key.
+Thiết kế riêng Ocean Blue (Deep Navy · Cobalt · Sky Blue), menu ngang và phần giới thiệu bản thân, nội dung EN/VI, dark/light, tìm kiếm, project filter, case-study detail, CV PDF, blog và lộ trình 2026–2030. Website tĩnh: không cần npm, framework, server, database hoặc API key.
 
 ## 1. Xem thử
 1. Giải nén ZIP, mở index.html bằng Chrome/Edge.
-2. Mặc định EN và Dark. Nhấn VI để chuyển sang tiếng Việt, nút mặt trời để bật Light Mode. Trình duyệt lưu lựa chọn.
+2. Mặc định EN và Light; lưu Dark/Light theo lựa chọn. Nhấn VI để chuyển sang tiếng Việt, nút mặt trời để bật Light Mode. Trình duyệt lưu lựa chọn.
 3. Kiểm tra menu, xem Project, chọn bộ lọc, đọc case study, nút tìm kiếm, tải CV và in CV.
 4. Kiểm tra nội dung CV, tên trường, mốc năm làm việc và link LinkedIn trước khi đăng. CV tải xuống là bản công khai tiếng Anh; Print Resume hiển thị nội dung theo ngôn ngữ đang chọn.
 5. Avatar TD được dùng vì chưa nhận ảnh chân dung của bạn.
