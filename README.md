@@ -3,7 +3,11 @@ Portfolio 2027 — updated 23/12/2026
 
 ## Portfolio + Technical Blog
 
-- `index.html`: bilingual homepage with horizontal navigation, self-introduction, About Me, evidence-first case studies, AI Lab, profile and CV.
+- `index.html`: concise bilingual homepage with an original animated data visualization, topic navigation and motion controls.
+- `portfolio.html?view=portfolio`: filterable projects, professional case evidence and role tracks.
+- `portfolio.html?view=about`: introduction, skills, experience, education, roadmap, UK gallery and contact links.
+- `portfolio.html?view=notes`: short technical notes preserved from the previous homepage.
+- `landing.css` and `landing.js`: responsive landing-page styling and accessible pause control.
 - `case-study.html?project=<slug>`: shareable case-study pages for all 11 existing projects.
 - `blog.html`: searchable, filterable technical journal, with five bilingual articles. Direct article URLs use `blog.html?article=<slug>`.
 - `portfolio-content.js`: project metadata, existing translations and article content; edit this file to add or revise articles.
