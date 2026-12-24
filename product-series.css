@@ -10,3 +10,5 @@
 .pa-code pre{overflow:auto;max-width:100%;background:#09243e;color:#e6f5ff;border:1px solid #285176;padding:18px;border-radius:10px;line-height:1.55;font-size:.9rem;white-space:pre}
 .pa-source{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.91rem}.pa-series-nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
 @media(max-width:600px){.pa-flow li{flex-basis:100%}.pa-series-banner .read-btn{width:100%}.pa-visual{padding:14px}}
+
+.pa-example{border:1px solid var(--line);border-radius:9px;background:var(--panel);padding:12px 16px;margin:10px 0}.pa-example summary{font-weight:650;cursor:pointer;color:var(--green)}.pa-example pre{margin-bottom:0}.pa-visual .read-actions{margin:8px 0 0}
