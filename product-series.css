@@ -1,0 +1,12 @@
+/* Ocean Blue styles scoped to the product series. */
+.pa-series-banner{background:linear-gradient(125deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,30px);display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 24px;flex-wrap:wrap}
+.pa-series-banner h2{margin:0 0 8px;font-size:clamp(1.35rem,2.5vw,1.8rem);color:var(--ink)}.pa-series-banner p{margin:0;color:var(--muted);font-size:1rem}
+.pa-notice{background:var(--panel2);border-left:4px solid var(--green);padding:16px 18px;margin-bottom:24px;border-radius:8px;color:var(--ink)}
+.pa-visual{border:1px solid var(--line);background:var(--panel);padding:20px;border-radius:14px;margin-bottom:26px}
+.pa-flow{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:18px 0 4px;padding:0;counter-reset:steps}
+.pa-flow li{counter-increment:steps;flex:1 1 125px;padding:12px 10px;background:var(--panel2);border:1px solid var(--line);border-radius:9px;font-size:.96rem;color:var(--ink)}
+.pa-flow li:before{content:counter(steps) ". ";font-weight:700;color:var(--green)}
+.pa-bar-row{margin:15px 0}.pa-bar-row>div:first-child{display:flex;justify-content:space-between;gap:14px;font-size:.95rem}.pa-track{height:20px;background:var(--panel2);border-radius:5px;overflow:hidden;margin-top:6px}.pa-track i{display:block;height:100%;background:linear-gradient(90deg,#1271b9,#38bdf8);border-radius:5px}
+.pa-code pre{overflow:auto;max-width:100%;background:#09243e;color:#e6f5ff;border:1px solid #285176;padding:18px;border-radius:10px;line-height:1.55;font-size:.9rem;white-space:pre}
+.pa-source{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.91rem}.pa-series-nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+@media(max-width:600px){.pa-flow li{flex-basis:100%}.pa-series-banner .read-btn{width:100%}.pa-visual{padding:14px}}
