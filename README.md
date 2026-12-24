@@ -9,8 +9,8 @@ Portfolio 2027 — updated 23/12/2026
 - `portfolio.html?view=notes`: short technical notes preserved from the previous homepage.
 - `landing.css` and `landing.js`: responsive landing-page styling and accessible pause control.
 - `case-study.html?project=<slug>`: shareable case-study pages for all 11 existing projects.
-- `blog.html`: searchable, filterable technical journal, with 25 bilingual articles (including a 20-lesson Product Analytics & Experimentation series). Direct article URLs use `blog.html?article=<slug>`.
-- `portfolio-content.js`: project metadata, existing translations and article content; edit this file to add or revise existing articles; `product-series.js` contains the 20 original bilingual lessons and `product-series.css` their visuals. The series is linked from `blog.html?topic=product`. Examples are synthetic educational illustrations; code is independent of production systems.
+- `blog.html`: searchable, filterable technical journal, with six bilingual articles (including a compact Product Analytics & Experimentation guide). Direct article URLs use `blog.html?article=<slug>`.
+- `portfolio-content.js`: project metadata, existing translations and article content; edit this file to add or revise existing articles; `product-series.js` contains the one compact bilingual Product Analytics guide and `product-series.css` its visuals. The guide is linked from `blog.html?article=product-analytics`; former lesson URLs resolve to the consolidated page. Examples are synthetic educational illustrations; code is independent of production systems.
 - `products.html`: applied AI prototypes and a digital resource roadmap (no checkout or paid products yet).
 - `learning.html`: English/IELTS goals, learning journal, Data & AI development and UK journey.
 - `hub.js`: shared bilingual controls for Products and Learning.
